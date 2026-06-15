@@ -1,0 +1,17 @@
+# One optional third-party dependency:
+pyperclip>=1.8.2   # Cross-platform clipboard support (recommended)
+                   # Install with: pip install pyperclip
+                   # If not installed, the app falls back to tkinter's built-in clipboard.
+
+# All other dependencies are Python standard library modules:
+#   - tkinter  (GUI)
+#   - random   (standard randomization)
+#   - secrets  (cryptographically secure randomization)
+#   - string   (character set constants)
+#   - re       (input validation)
+
+# Python >= 3.8 is required.
+
+# Note: tkinter is bundled with most Python installations.
+# Linux users — if tkinter is missing, install it with:
+#   sudo apt-get install python3-tk
